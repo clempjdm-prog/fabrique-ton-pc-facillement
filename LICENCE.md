@@ -1,4 +1,4 @@
-## 🔒 Licence
+## 🔒 Licence 📑
 
 **Tous droits réservés**
 
