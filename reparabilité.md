@@ -15,4 +15,4 @@
 
 >⚠️ les indice de reparabilité son selon se que je croit si j'ai fais des erreur signalé les moi merci de votre compreension 👍😊
 
->🛠️le pc que vous fabrique ré se trouve entre 7 et 10 car il est facile de le réparer mais se n'est pas le plus réparable .
+>🛠️le pc que vous fabrique ré se trouve entre 7 et 9 car il est facile de le réparer mais se n'est pas le plus réparable .
