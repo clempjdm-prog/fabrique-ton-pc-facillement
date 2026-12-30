@@ -14,6 +14,8 @@
 |emeteur de son|aelxveba haut parleur|10 €|
 |amplifier|amplificateur numerique|10€|
 |imprimé en 3D|ELEGOO centuari carbon|412,99 € hors promo 278 €|
+|ecrire|clavier officiel raspberry pi|23,90 €|
+|visualisation|Elecrow 5 pouce|43,10 €|
 
 
 |petit fourchette|grande fourchette|avec promotion|
