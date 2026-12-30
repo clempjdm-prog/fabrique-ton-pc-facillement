@@ -13,7 +13,7 @@
 |refroidissement|ventilateur pour raspberry pi 4|15€|
 |emeteur de son|aelxveba haut parleur|10 €|
 |amplifier|amplificateur numerique|10€|
-|imprimé en 3D|ELEGOO centuari carbon|278 € hors promo 412,99€|
+|imprimé en 3D|ELEGOO centuari carbon|412,99 € hors promo 278 €|
 
 
 |petit fourchette|grande fourchette|avec promotion|
