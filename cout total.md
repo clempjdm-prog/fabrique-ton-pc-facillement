@@ -18,8 +18,8 @@
 |visualisation|Elecrow 5 pouce|43,10 €|
 
 
-|petit fourchette|grande fourchette|avec promotion|
-|:---|:---|:---:
-|449,99 €|862,98 €|petite fourchete :313,99 €/grande fourchette : 591,99 €|
+|petit fourchette|grande fourchette|
+|:---|:---:|
+|342 €|929,28 €|
 
 >⚠️ les prix donné sont une ia qui les a donné avecles lien fourni dans le dossier composant merci de signaler les erreur et de me dire la corréction merci de votre compréension.
