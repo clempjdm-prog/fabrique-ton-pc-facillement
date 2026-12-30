@@ -4,7 +4,7 @@
 
 **étape 1 :** redémarrez  le Raspberry Pi et appuyez immédiatement sur la touche Échap (Esc) dès que le logo Raspberry Pi apparaît à l'écran pour entrer dans le menu UEFI
 
-**étape 2 :** Allez dans Device Manager (Gestionnaire de périphérique
+**étape 2 :** Allez dans Device Manager (Gestionnaire de périphérique)
 
 **étape 3:** Sélectionnez Raspberry Pi Configuration, puis Advanced Configuration.
 
