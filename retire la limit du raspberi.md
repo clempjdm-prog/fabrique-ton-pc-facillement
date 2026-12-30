@@ -10,5 +10,5 @@
 
 **étape 4 :** Repérez l'option Limit RAM to 3GB et passez-la de Enabled à Disabled
 
-**étape 5 :** 1. Appuyez sur F10 pour sauvegarder (confirmez avec Y), puis revenez à l'écran d'accueil et choisissez Reset pour redémarrer.
+**étape 5 :** Appuyez sur F10 pour sauvegarder (confirmez avec Y), puis revenez à l'écran d'accueil et choisissez Reset pour redémarrer.
 
