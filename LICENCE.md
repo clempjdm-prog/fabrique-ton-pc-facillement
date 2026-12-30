@@ -4,7 +4,7 @@
 
 Copyright © 2026 **[clempjdm-prog]**. Tous droits réservés.
 
-Aucune partie de ce projet, y compris son code source, ses composants, ses documents, ses images et sa documentation, ne peut être copiée, reproduite, distribuée, modifiée, vendue ou utilisée dans un autre projet sans l'autorisation écrite préalable de l'auteur.
+>**vous avez le droit de fabrique le pc mais interdis le revendre sans accord de l'auteur interdiction de copier ou de modifier ce depot github**
 
 > **⚠️ Restrictions d'usage :** L'utilisation, la fabrication, la modification ou la commercialisation du PC ou de tout contenu issu de ce projet sont strictement interdites sans autorisation explicite. Toute utilisation non autorisée pourra faire l'objet de poursuites.
 
