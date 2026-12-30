@@ -26,4 +26,9 @@ description : **dans ce document se trouve le lien openscad downlad et un texte 
 description : vous apprend a installé le systeme WoR
 
 **cout total**
-[cout total]
+[cout total](https://github.com/clempjdm-prog/fabrique-ton-pc-facillement/blob/main/cout%20total.md)
+
+description : vous dis se que sa vas vous couté
+
+**reparabilité**
+[reparabilité]()
