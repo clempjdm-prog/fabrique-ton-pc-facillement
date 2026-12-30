@@ -21,7 +21,7 @@ Pour réussir le montage sans te tromper, suis les fichiers du dépôt dans cet 
 3. **Coque 3D [model d'impresion](https://github.com/clempjdm-prog/fabrique-ton-pc-facillement/blob/main/model%20d'impresion.md) :** Récupère le code OpenSCAD pour imprimer le boîtier et le capot de l'écran en PETG.
 5. **Installation de Windows 11 [system d'exploitation.md](https://github.com/clempjdm-prog/fabrique-ton-pc-facillement/blob/main/system%20d'exploitation.md) :** Installe Windows 11 sur le SSD grâce à WoR-flasher.
 6. **Débloquer la mémoire vive [retire la limit du raspberi.md](https://github.com/clempjdm-prog/fabrique-ton-pc-facillement/blob/main/retire%20la%20limit%20du%20raspberi.md) :** Retire la limite des 3 Go de RAM pour profiter de toute la puissance du Raspberry Pi 4.
-7. **Entretien (`reparabilité.md`) :** Consulte la note de réparabilité du PC pour savoir s'il est facile à démonter et réparer.
+7. **Entretien [reparabilité.md](https://github.com/clempjdm-prog/fabrique-ton-pc-facillement/blob/main/reparabilit%C3%A9.md) :** Consulte la note de réparabilité du PC pour savoir s'il est facile à démonter et réparer.
 
 ---
 
