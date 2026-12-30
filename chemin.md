@@ -31,4 +31,6 @@ description : vous apprend a installé le systeme WoR
 description : vous dis se que sa vas vous couté
 
 **reparabilité**
-[reparabilité]()
+[reparabilité](https://github.com/clempjdm-prog/fabrique-ton-pc-facillement/blob/main/reparabilit%C3%A9.md)
+
+description : c'est l'indice de reparabilité
