@@ -33,5 +33,8 @@ Pour réussir le montage sans te tromper, suis les fichiers du dépôt dans cet 
 
 ## pour bien se retrouver en tous ces fichier 📁
 
+[chemin](https://github.com/clempjdm-prog/fabrique-ton-pc-facillement/blob/main/chemin.md)
+
+---
 
 💬 *Si tu remarques une erreur ou si tu as une idée pour améliorer le projet, n'hésite pas à me le signaler dans l'onglet **Issues** !* ;)
