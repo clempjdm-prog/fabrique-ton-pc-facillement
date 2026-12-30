@@ -23,6 +23,11 @@ description : **dans ce document se trouve le lien openscad downlad et un texte 
 **system d'exploitation**
 [system d'exploitation](https://github.com/clempjdm-prog/fabrique-ton-pc-facillement/blob/main/system%20d'exploitation.md)
 
+**README.MD
+[readme](https://github.com/clempjdm-prog/fabrique-ton-pc-facillement/blob/main/README.md)
+
+description : **petie page pour bien commencer**
+
 description : vous apprend a installé le systeme WoR
 
 **cout total**
