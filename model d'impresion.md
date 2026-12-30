@@ -6,4 +6,4 @@ se model est a metre dans open scad a telechargé dans se lien
 :[https://openscad.org/downloads.html](https://openscad.org/downloads.html)
 **OPENSCAD**
 
-bash
+'''openscad
