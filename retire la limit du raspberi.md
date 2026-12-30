@@ -1,5 +1,7 @@
 ## 🔓 comment retiré la limite des 3 go ram utilisé sur raspberi pi 4
 
+**note : le system d'exploitation dans ce tuto est windows 11**
+
 **étape 1 :** redémarrez  le Raspberry Pi et appuyez immédiatement sur la touche Échap (Esc) dès que le logo Raspberry Pi apparaît à l'écran pour entrer dans le menu UEFI
 
 **étape 2 :** Allez dans Device Manager (Gestionnaire de périphérique
