@@ -30,4 +30,4 @@ Pour réussir le montage sans te tromper, suis les fichiers du dépôt dans cet 
 * **Non étanche :** Ce boîtier imprimé en 3D n'est pas étanche. Ne l'utilise pas sous la pluie ou près de l'eau.
 * **Licence (`LICENCE.md`) :** Tu as le droit de fabriquer ce PC pour toi-même, mais il est interdit de le revendre ou de copier ce dépôt sans mon accord.
 
-💬 *Si tu remarques une erreur ou si tu as une idée pour améliorer le projet, n'hésite pas à me le signaler dans l'onglet **Issues** !* 😉
+💬 *Si tu remarques une erreur ou si tu as une idée pour améliorer le projet, n'hésite pas à me le signaler dans l'onglet **Issues** !* ;)
